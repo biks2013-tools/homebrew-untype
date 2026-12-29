@@ -2,10 +2,10 @@ cask "untype" do
   version "0.1.0,111"
   sha256 "740a86906a04ae11cef3072405b33f6c96532051d3c60111eaa8de07115d065a"
 
-  url "https://github.com/biks2013-tools/untype-s/releases/download/v#{version.csv.first}-b#{version.csv.second}/untype-#{version.csv.first}.dmg"
+  url "https://github.com/BikS2013-tools-history/untype-s/releases/download/v#{version.csv.first}-b#{version.csv.second}/untype-#{version.csv.first}.dmg"
   name "untype"
   desc "Push-to-talk voice dictation with optional LLM refinement and translation"
-  homepage "https://github.com/biks2013-tools/untype-s"
+  homepage "https://github.com/BikS2013-tools-history/untype-s"
 
   livecheck do
     url :url
@@ -44,7 +44,7 @@ cask "untype" do
          Monitoring too if the hotkey does not fire while another app is in
          front. Quit and relaunch after changing permissions.
 
-    Technical deck: https://biks2013-tools.github.io/untype-s/
+    Technical deck: https://biks2013-tools-history.github.io/untype-s/
     ~/.tool-agents/untype/.env is kept on uninstall and on zap.
   EOS
 end
